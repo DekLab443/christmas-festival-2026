@@ -1,0 +1,11 @@
+name = "charoensin"
+main = "src/index.js"
+compatibility_date = "2026-12-05"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[r2_buckets]]
+binding = "home"
+bucket_name = "REPLACE_WITH_YOUR_EXISTING_R2_BUCKET_NAME"
